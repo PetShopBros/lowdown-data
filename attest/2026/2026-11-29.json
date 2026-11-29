@@ -1,0 +1,91 @@
+{
+  "format": "lowdown-attestation/1",
+  "day": "2026-11-29",
+  "created_at": "2026-11-29T00:45:46.593Z",
+  "statement": "Lowdown held the archive files listed in these manifests, with these SHA-256 digests, when this attestation was created. It says nothing about whether the observations are correct, and it is not a score.",
+  "signing_key_id": "7af8f66ca71c228b",
+  "prev": {
+    "path": "attest/2026/2026-11-28.json",
+    "sha256": "64bf58820098b9c9ff9c9363c3ba05e4365e02d8c05678c4a99c3d0ac81c146c"
+  },
+  "baseline": false,
+  "public_archive": {
+    "repository": "https://github.com/PetShopBros/lowdown-data",
+    "manifest_sha256": "4d51c53506cabd59bd2f755aa2699813251a4e5d53d8f814919b8a4220ddf306",
+    "entries": 98,
+    "new_entries": [
+      {
+        "dataset": "observations",
+        "day": "2026-11-28",
+        "path": "scanner_observations/daily/2026/11/2026-11-28.csv.gz",
+        "rows": 24395,
+        "bytes": 3187635,
+        "sha256": "39951963a8923428f5f9c6d76e658442ca755660a7d2adad6991a645d9a3d632"
+      },
+      {
+        "dataset": "registry_changes",
+        "day": "2026-11-28",
+        "path": "registry_changes/daily/2026/11/2026-11-28.csv.gz",
+        "rows": 3120,
+        "bytes": 68281,
+        "sha256": "63e643dc06df150f785261522978e0e285b197324e0c6ec5496499a030577b81"
+      }
+    ]
+  },
+  "private_archive": {
+    "note": "Not published. Digests only; files can be shown later and checked against these values.",
+    "manifest_sha256": "e10b10defc38c5cf09fcf73a0dbccb25e53b5d5f5986afbca9d0f8351038821a",
+    "entries": 347,
+    "new_entries": [
+      {
+        "dataset": "interactions",
+        "day": "2026-11-28",
+        "rows": 100,
+        "bytes": 3881,
+        "sha256": "a881ede14fcbe9aa9bee9204be9ebc1216de3ca79ba03ef1bf9dc5a99b3bad8a"
+      },
+      {
+        "dataset": "lookups",
+        "day": "2026-11-28",
+        "rows": 10269,
+        "bytes": 537208,
+        "sha256": "324775e61c76acefea2d75d139ef474df0a7f4aaee152d81b1d1e61fc1172e0d"
+      },
+      {
+        "dataset": "reviews",
+        "day": "2026-11-28",
+        "rows": 0,
+        "bytes": 20,
+        "sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+      },
+      {
+        "dataset": "sandbox_runs",
+        "day": "2026-11-27",
+        "rows": 1417,
+        "bytes": 215957,
+        "sha256": "9e7560376ccad2d0744dab789183d8a883a88b197890e36c0ca7a0f9056fba02"
+      },
+      {
+        "dataset": "tool_defs",
+        "day": "2026-11-28",
+        "rows": 18354,
+        "bytes": 11965761,
+        "sha256": "4c0b7bcae8d26e21f21aeec9a96c94ce9f8ee88d6d2ea3c58038659cb41c1e4e"
+      },
+      {
+        "dataset": "tool_flags",
+        "day": "2026-11-28",
+        "rows": 545,
+        "bytes": 25989,
+        "sha256": "c57139132ec783aa12d8bcaaf167b208fd8ffd6e231511cb818d04a2025b1990"
+      },
+      {
+        "dataset": "tool_set_versions",
+        "day": "2026-11-28",
+        "rows": 2684,
+        "bytes": 2364000,
+        "sha256": "9f3bc163f285aefa2972cfd8fcbfb747f7f7015b5edae8f368f78e58850560d5"
+      }
+    ]
+  }
+}
