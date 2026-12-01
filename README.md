@@ -2,6 +2,8 @@
 
 Lowdown is a time-series record of the gap between what the official MCP Registry declares and what is actually observed. It records what changed and when. It does not score, grade, or rank servers.
 
+Monthly report: [2026-11](https://petshopbros.github.io/lowdown-pages/reports/2026-11.html) — what the Registry declared and what was observed during the month, with method and coverage.
+
 This repository holds the public output of the Lowdown Scanner: a daily summary report and the raw observation records.
 
 ## Contents
