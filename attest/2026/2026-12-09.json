@@ -1,0 +1,467 @@
+{
+  "format": "lowdown-attestation/1",
+  "day": "2026-12-09",
+  "created_at": "2026-12-09T00:46:17.693Z",
+  "statement": "Lowdown held the archive files listed in these manifests, with these SHA-256 digests, when this attestation was created. It says nothing about whether the observations are correct, and it is not a score.",
+  "signing_key_id": "7af8f66ca71c228b",
+  "prev": {
+    "path": "attest/2026/2026-12-08.json",
+    "sha256": "0e36d4fa52bc895869a5941a7c7c4bf297aafaca21147f2a0651a89fbf0f092c"
+  },
+  "baseline": false,
+  "public_archive": {
+    "repository": "https://github.com/PetShopBros/lowdown-data",
+    "manifest_sha256": "1fdd3b6c0f1d869fbddb2096bc5eabb8280d8450554352f71e80bf95dcbed000",
+    "entries": 167,
+    "new_entries": [
+      {
+        "dataset": "observations",
+        "day": "2026-12-08",
+        "path": "scanner_observations/daily/2026/12/2026-12-08.csv.gz",
+        "rows": 26930,
+        "bytes": 3517622,
+        "sha256": "45728f77f1ff4ab4fe783f4e86a15893989fca614f81b7b8104ed9b65d65e155"
+      },
+      {
+        "dataset": "registry_changes",
+        "day": "2026-12-08",
+        "path": "registry_changes/daily/2026/12/2026-12-08.csv.gz",
+        "rows": 3398,
+        "bytes": 76500,
+        "sha256": "c198b289761b8a2a7514159f9a66793f330cb4414ca68a82629b30f891066a08"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-10-23",
+        "path": "stdio_sandbox/daily/2026/10/2026-10-23.csv.gz",
+        "rows": 420,
+        "bytes": 11365,
+        "sha256": "3ad66b9debe182d2e635f94b1a851d09ed6335a0dade31a60f6a2d902a074489"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-10-24",
+        "path": "stdio_sandbox/daily/2026/10/2026-10-24.csv.gz",
+        "rows": 400,
+        "bytes": 11103,
+        "sha256": "fcbc627da2dc543bbc2f24d8ac5b39edaad561744725522f68102075bf3eebb7"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-10-25",
+        "path": "stdio_sandbox/daily/2026/10/2026-10-25.csv.gz",
+        "rows": 819,
+        "bytes": 23426,
+        "sha256": "9993d80d5ec2d55c81e46e82107ceecfe0ba97c27590848aefe6bbfcfa2538a0"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-10-26",
+        "path": "stdio_sandbox/daily/2026/10/2026-10-26.csv.gz",
+        "rows": 1476,
+        "bytes": 40014,
+        "sha256": "a1cdd171d04aa1fafb8fcb07715ea2b2330eccfd5191b10ef70213d2da3e6394"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-10-27",
+        "path": "stdio_sandbox/daily/2026/10/2026-10-27.csv.gz",
+        "rows": 1543,
+        "bytes": 42076,
+        "sha256": "b8abb49e075bdf350ce6b49b429810b11dc3ba9510fc771a944d303efa5b24e5"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-10-28",
+        "path": "stdio_sandbox/daily/2026/10/2026-10-28.csv.gz",
+        "rows": 1521,
+        "bytes": 38027,
+        "sha256": "b919039c15b2fa069b99d1c0fcd50f3b89bdadbdc96670af423af8efbb8fb14c"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-10-29",
+        "path": "stdio_sandbox/daily/2026/10/2026-10-29.csv.gz",
+        "rows": 1509,
+        "bytes": 39778,
+        "sha256": "1505996e143c6664f573ab4cbcfa4f20457df8f0402daaf69d04bcc45e7c7df2"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-10-30",
+        "path": "stdio_sandbox/daily/2026/10/2026-10-30.csv.gz",
+        "rows": 2152,
+        "bytes": 47986,
+        "sha256": "5eeeb994b199cb5221ff7f567d1e7b0eb617537559ed01f56796bb3dec64eb4b"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-10-31",
+        "path": "stdio_sandbox/daily/2026/10/2026-10-31.csv.gz",
+        "rows": 1500,
+        "bytes": 32993,
+        "sha256": "c34f1951dddf94bbb90e657ef81be7d76adce1d4187ecdc1051cb9f49df72153"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-01",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-01.csv.gz",
+        "rows": 931,
+        "bytes": 23017,
+        "sha256": "0a6716a5cd56676a122ca8374cc770f2f372e79014602739c5abe4abdddabe85"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-02",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-02.csv.gz",
+        "rows": 1626,
+        "bytes": 38541,
+        "sha256": "c1d9b2aefea273a1a544bc7b1cd2c34eda6a14aac0c0b519ca173575305d49ab"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-03",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-03.csv.gz",
+        "rows": 1401,
+        "bytes": 35253,
+        "sha256": "efb929503027e0e945720044285091dbf66497bddba9f789928aa5716f2ef2b0"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-04",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-04.csv.gz",
+        "rows": 1501,
+        "bytes": 39217,
+        "sha256": "0c53b2cf4fc598942b1c06414daaa82466be7531958579c34faaff6eae27c676"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-05",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-05.csv.gz",
+        "rows": 921,
+        "bytes": 25685,
+        "sha256": "42254226354f3838ccefed4e249ac7001f566e14b172c6accdc963fa6a953cd0"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-06",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-06.csv.gz",
+        "rows": 958,
+        "bytes": 23264,
+        "sha256": "335e458604d1a218ac572e967f167eea27f98606c55345ae74d38e9b9327c8ff"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-07",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-07.csv.gz",
+        "rows": 1351,
+        "bytes": 35728,
+        "sha256": "cd1e93e1988bc35ce50981c9c12b615d11cb7a94ec3204fdbfa2bffb7eddbe4c"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-08",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-08.csv.gz",
+        "rows": 1439,
+        "bytes": 37163,
+        "sha256": "7458f12ffb16e464297c4f5fc4482277b77eb2c47fee47cbeb77b6d392aac666"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-09",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-09.csv.gz",
+        "rows": 1547,
+        "bytes": 38636,
+        "sha256": "00e9e71723e3418356322f979f691fc5ca985d8e11033ba678249b051d40ac16"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-10",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-10.csv.gz",
+        "rows": 1408,
+        "bytes": 33229,
+        "sha256": "aa4f5c81485bc73fe9b79081def49a8f40dc0762893458e6b46d36d1cc9deb42"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-11",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-11.csv.gz",
+        "rows": 1456,
+        "bytes": 38133,
+        "sha256": "c181684c6b474c88fafdde705f41acd983f73550b264c9eb2f9ad51e7efab1b5"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-12",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-12.csv.gz",
+        "rows": 1381,
+        "bytes": 38629,
+        "sha256": "079dde4039d3e53bfa9a58dd3a4176ba181eaac55cbc9291e1640b0a81b2c72c"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-13",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-13.csv.gz",
+        "rows": 1411,
+        "bytes": 38750,
+        "sha256": "393362ed79ab523c0f4f5f2c67b9e631ad0bb7be8d466a2d4df44c139516baa7"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-14",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-14.csv.gz",
+        "rows": 1465,
+        "bytes": 38593,
+        "sha256": "d16f7b75d3de3143d0957962bca4ad33f33f8155cef87274ae99e8e1deb51e5d"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-15",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-15.csv.gz",
+        "rows": 1550,
+        "bytes": 41847,
+        "sha256": "16fdd7a26f68ab429dab468dc4a90499fdf19b9b8995e274a6be5efa70db1f75"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-16",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-16.csv.gz",
+        "rows": 1403,
+        "bytes": 38131,
+        "sha256": "6da16e210c4370d9cb995e673d97180b8345082d013383c14ff2ca4dceccf350"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-17",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-17.csv.gz",
+        "rows": 1646,
+        "bytes": 42021,
+        "sha256": "0de640b7344afbedc77c7d669bc9dafefdf2ea9f830b338fc0b4899711faba96"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-18",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-18.csv.gz",
+        "rows": 1333,
+        "bytes": 36556,
+        "sha256": "7a5e0ba28901c266b2b335ae9104f29e5cf1c26fc93c0df97e93a02ad337a504"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-19",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-19.csv.gz",
+        "rows": 1478,
+        "bytes": 40480,
+        "sha256": "c73ca86ad37f22b07ea1c0b695e966bad58b39baa216ff1b38e3e912bc1cb968"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-20",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-20.csv.gz",
+        "rows": 1350,
+        "bytes": 37101,
+        "sha256": "fb3fa0071fb013cc7446ba32545a3157bdce9051df07d5db22dd25afe194e33f"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-21",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-21.csv.gz",
+        "rows": 1487,
+        "bytes": 36626,
+        "sha256": "31dde662faeaa9450a5cb6f929a0e3af31d91daacbb8d6ef6456e4441d41f2d5"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-22",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-22.csv.gz",
+        "rows": 1432,
+        "bytes": 37054,
+        "sha256": "ee5419338f01ec6c8b2927746ae24565a3afc9591ae74dc418c3b5fa4c390e5e"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-23",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-23.csv.gz",
+        "rows": 1326,
+        "bytes": 35967,
+        "sha256": "83551df792f848accba9fcbdd7b3c5776d6a3cf093e10e20ed2b7d883c3b2078"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-24",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-24.csv.gz",
+        "rows": 1435,
+        "bytes": 37425,
+        "sha256": "e5284007e9f7a977243335edf4bb9be75381afa2bc66e6b0b2934819ebde0b90"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-25",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-25.csv.gz",
+        "rows": 1431,
+        "bytes": 33608,
+        "sha256": "8266090257b48005ce33be8139a5362caeeb6eb64f9b507c79a59293e7b002f7"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-26",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-26.csv.gz",
+        "rows": 1399,
+        "bytes": 36737,
+        "sha256": "e82d9163205c9dd46ca24c251ca345e9743a87fb8d3dae6ab5d066d704723f1c"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-27",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-27.csv.gz",
+        "rows": 1417,
+        "bytes": 37381,
+        "sha256": "70118f5eaaca79bc1a4e7aab6b40046127fd625167e9fc29f347507d03bfdb8b"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-28",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-28.csv.gz",
+        "rows": 1582,
+        "bytes": 38685,
+        "sha256": "b718e61dc8ee0ba8f3b7302d3984bf6aa75d62aecbd2a0a1a379b6d4f8f250aa"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-29",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-29.csv.gz",
+        "rows": 1540,
+        "bytes": 40490,
+        "sha256": "3c81ec61f242c010943e3cc137e204488c58972c648a988ebc575a5f31251bb5"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-11-30",
+        "path": "stdio_sandbox/daily/2026/11/2026-11-30.csv.gz",
+        "rows": 1354,
+        "bytes": 37082,
+        "sha256": "a5f1a241d7e5c0252b3cadc9bcc48e70f59c7af9cd4dea1ff3b19a998f532835"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-12-01",
+        "path": "stdio_sandbox/daily/2026/12/2026-12-01.csv.gz",
+        "rows": 1456,
+        "bytes": 40656,
+        "sha256": "9c91d5358ac8d5baa9d40c270f3340628b2fd4f4b6e5aaa6304216fe91a7344b"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-12-02",
+        "path": "stdio_sandbox/daily/2026/12/2026-12-02.csv.gz",
+        "rows": 1417,
+        "bytes": 39878,
+        "sha256": "fb76101ca7b6043033c4f9fee0702f6982e5ad7604ed0e8e32ed2e4c531f2b34"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-12-03",
+        "path": "stdio_sandbox/daily/2026/12/2026-12-03.csv.gz",
+        "rows": 1110,
+        "bytes": 31085,
+        "sha256": "918ee31e6d9237d46de58288a329d7a7bceba1f34b6e6b5c70e8449e6ae6d91a"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-12-04",
+        "path": "stdio_sandbox/daily/2026/12/2026-12-04.csv.gz",
+        "rows": 941,
+        "bytes": 25962,
+        "sha256": "49daa42b0a42e376e469b1957b5fa91313e3386d0b511f84cc336cc69629458f"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-12-05",
+        "path": "stdio_sandbox/daily/2026/12/2026-12-05.csv.gz",
+        "rows": 996,
+        "bytes": 27956,
+        "sha256": "5a454a8fadf9907008ea625e0d15fed972e34e20cf15c9f7bf7fed4e047f9fc5"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-12-06",
+        "path": "stdio_sandbox/daily/2026/12/2026-12-06.csv.gz",
+        "rows": 847,
+        "bytes": 23133,
+        "sha256": "db6353ee8b5db8842b802e83e093e4f5c799faa80ebe7f9dc11132d3f9d1cb25"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-12-07",
+        "path": "stdio_sandbox/daily/2026/12/2026-12-07.csv.gz",
+        "rows": 769,
+        "bytes": 21616,
+        "sha256": "769e9b233a47eaeda76652a02b222c4e246d31faf450b08f24b4b703734effcf"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-12-08",
+        "path": "stdio_sandbox/daily/2026/12/2026-12-08.csv.gz",
+        "rows": 927,
+        "bytes": 25263,
+        "sha256": "0fd00652a646c300f3e78c80ca5825a2ecb1e27bdefb603234c82ee8925e045e"
+      }
+    ]
+  },
+  "private_archive": {
+    "note": "Not published. Digests only; files can be shown later and checked against these values.",
+    "manifest_sha256": "e264b6d61778f6f313080b27d943beaee819fb39258929d00122652945e671a2",
+    "entries": 417,
+    "new_entries": [
+      {
+        "dataset": "interactions",
+        "day": "2026-12-08",
+        "rows": 82,
+        "bytes": 3525,
+        "sha256": "52104a23124ee495b94414aa171fb78befae1c6a0f4d5db2a6472b8cee1ffc9f"
+      },
+      {
+        "dataset": "lookups",
+        "day": "2026-12-08",
+        "rows": 49767,
+        "bytes": 2673153,
+        "sha256": "053a6ac638bcf03ea8c24df2e41f0a5cbb85cb645aa9abcb058fa2a7cc56db6c"
+      },
+      {
+        "dataset": "reviews",
+        "day": "2026-12-08",
+        "rows": 0,
+        "bytes": 20,
+        "sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+      },
+      {
+        "dataset": "sandbox_runs",
+        "day": "2026-12-07",
+        "rows": 769,
+        "bytes": 123328,
+        "sha256": "f4075988501bdde034a18c6a481d1a1ae0da294b19153500a3f4f45041f3d45d"
+      },
+      {
+        "dataset": "tool_defs",
+        "day": "2026-12-08",
+        "rows": 13801,
+        "bytes": 10388076,
+        "sha256": "939477c4092cf449005372b43643b99cec4a2cc0e1f62828388a3188daed3f98"
+      },
+      {
+        "dataset": "tool_flags",
+        "day": "2026-12-08",
+        "rows": 374,
+        "bytes": 18539,
+        "sha256": "0d0b13994c450b71bff6e3356be13ef6c9711365e5f951abb6f72bae584e89b8"
+      },
+      {
+        "dataset": "tool_set_versions",
+        "day": "2026-12-08",
+        "rows": 2452,
+        "bytes": 1790472,
+        "sha256": "b222bbd059d3615bd41782616919df70f0f032c0cf0780c21cdb1c94f6fdd9e3"
+      }
+    ]
+  }
+}
