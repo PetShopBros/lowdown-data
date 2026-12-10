@@ -1,0 +1,847 @@
+{
+  "format": "lowdown-attestation/1",
+  "day": "2026-12-10",
+  "created_at": "2026-12-10T00:47:28.376Z",
+  "statement": "Lowdown held the archive files listed in these manifests, with these SHA-256 digests, when this attestation was created. It says nothing about whether the observations are correct, and it is not a score.",
+  "signing_key_id": "7af8f66ca71c228b",
+  "prev": {
+    "path": "attest/2026/2026-12-09.json",
+    "sha256": "4fc5408c22aed5c475fc1f5b0be2770524b8890158f97fd3994cf5d6d1f5eff9"
+  },
+  "baseline": false,
+  "public_archive": {
+    "repository": "https://github.com/PetShopBros/lowdown-data",
+    "manifest_sha256": "ae0907f3ceacde6daf576780753dba4aaa8607138d4c680d689b4f83797a4c64",
+    "entries": 225,
+    "new_entries": [
+      {
+        "dataset": "observations",
+        "day": "2026-12-09",
+        "path": "scanner_observations/daily/2026/12/2026-12-09.csv.gz",
+        "rows": 27153,
+        "bytes": 3534665,
+        "sha256": "39369333e627aa9ae5d6f435137ac809901fd52fc57eaaa1d17a7a1d151da8b9"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-15",
+        "path": "radar/daily/2026/10/2026-10-15.csv.gz",
+        "rows": 8,
+        "bytes": 594,
+        "sha256": "a44f55b200289be1e8b5e3e3ce3efb7b32adab1ba3a7dc93c37f39291a5bca03"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-16",
+        "path": "radar/daily/2026/10/2026-10-16.csv.gz",
+        "rows": 13,
+        "bytes": 720,
+        "sha256": "2b4d66a6a6747f35a0d5d31e1f5e97cc1826b309e84324b82f804cf27f5d1aa6"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-17",
+        "path": "radar/daily/2026/10/2026-10-17.csv.gz",
+        "rows": 8,
+        "bytes": 566,
+        "sha256": "39679209c7c6b705278e6dc51366cdebe9a97e48cf254f47b1ea240704339ba9"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-18",
+        "path": "radar/daily/2026/10/2026-10-18.csv.gz",
+        "rows": 8,
+        "bytes": 599,
+        "sha256": "34b281d038e559018f9df43fcd3eb95727a957d6bc513437794388db49928c9d"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-19",
+        "path": "radar/daily/2026/10/2026-10-19.csv.gz",
+        "rows": 11,
+        "bytes": 703,
+        "sha256": "cb43feb0e14e30b07bc91c14dc49924dff60516c95e4927a814e04d1868256aa"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-20",
+        "path": "radar/daily/2026/10/2026-10-20.csv.gz",
+        "rows": 16,
+        "bytes": 862,
+        "sha256": "9d8ee6e7b6a8abc339d2e252246a0aa3f2aa5c66a450e101cfd659bce3aa43bb"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-21",
+        "path": "radar/daily/2026/10/2026-10-21.csv.gz",
+        "rows": 1,
+        "bytes": 246,
+        "sha256": "49b7d866c173ac00261fad58ce9e03de8d761923015f3b8d991902c8bb3c96d5"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-22",
+        "path": "radar/daily/2026/10/2026-10-22.csv.gz",
+        "rows": 13,
+        "bytes": 816,
+        "sha256": "2c55d800e037f8f63601e179c98cc6144e1dfa9f1c9cb8b0d923802b6edbb49e"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-23",
+        "path": "radar/daily/2026/10/2026-10-23.csv.gz",
+        "rows": 14,
+        "bytes": 865,
+        "sha256": "e7b0a690ffdc927f1e71aeacb692970e1a7db84691fef7eb970f1707ab28d411"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-24",
+        "path": "radar/daily/2026/10/2026-10-24.csv.gz",
+        "rows": 37,
+        "bytes": 1513,
+        "sha256": "2b0b04c1e1e6d7c15fed44b21fcb93efa568c240c7774d56cc4f24c8c7b476e8"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-25",
+        "path": "radar/daily/2026/10/2026-10-25.csv.gz",
+        "rows": 13,
+        "bytes": 863,
+        "sha256": "c9122b14711aa05c898cbe06f24bbcec17b1efd130c46ae51a94bd90b2133913"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-26",
+        "path": "radar/daily/2026/10/2026-10-26.csv.gz",
+        "rows": 12,
+        "bytes": 815,
+        "sha256": "ae727de71b4651934138415eb1072daa876a2e04cda1d9449da9d58beda44ebb"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-27",
+        "path": "radar/daily/2026/10/2026-10-27.csv.gz",
+        "rows": 42,
+        "bytes": 1842,
+        "sha256": "609de0114f4adbc82a23a84c89481b2a0b9bfab3620638fa130c81082ca467a2"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-28",
+        "path": "radar/daily/2026/10/2026-10-28.csv.gz",
+        "rows": 31,
+        "bytes": 1452,
+        "sha256": "9bdb9baba38a812e3bb2363970eba2676d8b16690b32529e74d3f29862de6dd9"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-29",
+        "path": "radar/daily/2026/10/2026-10-29.csv.gz",
+        "rows": 47,
+        "bytes": 2099,
+        "sha256": "a18a61a8e0b5e8803e00ad8dbcfc7bd8b2aae033da1cd008fa68e84a43124f7b"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-30",
+        "path": "radar/daily/2026/10/2026-10-30.csv.gz",
+        "rows": 40,
+        "bytes": 1806,
+        "sha256": "46b98592f4f8a7721178c656b9e758174bd1654c075c29fc1b81837b3d5fe0e7"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-10-31",
+        "path": "radar/daily/2026/10/2026-10-31.csv.gz",
+        "rows": 45,
+        "bytes": 2066,
+        "sha256": "2dafd77be56a3253fb5f808bc00ce3e8b473d6b0efec19a98bd6f1dc9f7a7dff"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-01",
+        "path": "radar/daily/2026/11/2026-11-01.csv.gz",
+        "rows": 25,
+        "bytes": 1288,
+        "sha256": "603cbf5100086d842819dfa1fa14e9173dc49ff705c163a27af3bd297d2deb97"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-02",
+        "path": "radar/daily/2026/11/2026-11-02.csv.gz",
+        "rows": 33,
+        "bytes": 1743,
+        "sha256": "1204bddd45d5129efd692edfb44f6e4ada4a7fcd2f9ea3fb7e54b36e9956dc51"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-03",
+        "path": "radar/daily/2026/11/2026-11-03.csv.gz",
+        "rows": 38,
+        "bytes": 1871,
+        "sha256": "0afe34304a550cd12c698fe447662410b0c907f95e8c030c7c5a1b9f729466c9"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-04",
+        "path": "radar/daily/2026/11/2026-11-04.csv.gz",
+        "rows": 34,
+        "bytes": 1621,
+        "sha256": "f3547122778c6233fd672cf98c84ecae88d8b2f5a02039d2b3e51e2b8dbb674f"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-05",
+        "path": "radar/daily/2026/11/2026-11-05.csv.gz",
+        "rows": 27,
+        "bytes": 1358,
+        "sha256": "78786afae9b14dfd94ed36558970b0495e0dd63279b5342ed1d860527d999195"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-06",
+        "path": "radar/daily/2026/11/2026-11-06.csv.gz",
+        "rows": 68,
+        "bytes": 2810,
+        "sha256": "8637b6bcafd550e66a220db1a3da3e8588205af56cb21fcff47d990a69f2ed17"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-07",
+        "path": "radar/daily/2026/11/2026-11-07.csv.gz",
+        "rows": 83,
+        "bytes": 3086,
+        "sha256": "84d94c94da3102d94bf10b8019fbeb2fa92866401552d53b00db058993b1da77"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-08",
+        "path": "radar/daily/2026/11/2026-11-08.csv.gz",
+        "rows": 51,
+        "bytes": 2226,
+        "sha256": "3c8c4a58bb2ef2c8a4f65d6c1863026ea3ec05e1960ef6f1b53815e78a756415"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-09",
+        "path": "radar/daily/2026/11/2026-11-09.csv.gz",
+        "rows": 42,
+        "bytes": 1793,
+        "sha256": "9235fb42793cf0997a8d3672527273a3d070d25c09832c2292157645ca2f765b"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-10",
+        "path": "radar/daily/2026/11/2026-11-10.csv.gz",
+        "rows": 77,
+        "bytes": 3018,
+        "sha256": "113f9aaa3a1640ab523c1aa9c99171203b644495f24cc1d3d1e8cfc3823095ab"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-11",
+        "path": "radar/daily/2026/11/2026-11-11.csv.gz",
+        "rows": 88,
+        "bytes": 3303,
+        "sha256": "acf22cc06d9bef0ebda9c9facfd529810ae100504cec253616b6ba7706e3bdcc"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-12",
+        "path": "radar/daily/2026/11/2026-11-12.csv.gz",
+        "rows": 98,
+        "bytes": 3549,
+        "sha256": "f18720ed2860c4ebfdd87822e6c1d21cecc376b886c3f51d95f504f4a02e2456"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-13",
+        "path": "radar/daily/2026/11/2026-11-13.csv.gz",
+        "rows": 220,
+        "bytes": 5830,
+        "sha256": "88c88482d1855f697d688661e909ebdc4591ca2dd12236bb5604302f055a4c85"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-14",
+        "path": "radar/daily/2026/11/2026-11-14.csv.gz",
+        "rows": 75,
+        "bytes": 2983,
+        "sha256": "5f8b77e7203d82c4d216674b31b319e4e4a8fb18c56dd4db25944800e5e40f86"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-15",
+        "path": "radar/daily/2026/11/2026-11-15.csv.gz",
+        "rows": 51,
+        "bytes": 2188,
+        "sha256": "5896ae065a347960a396c978b9ea95b57326c9bc5ad5c62309194bb87cdef452"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-16",
+        "path": "radar/daily/2026/11/2026-11-16.csv.gz",
+        "rows": 55,
+        "bytes": 2179,
+        "sha256": "bf32cd1af95b7a61a03cd5ee7c573accefa9f2a2056dc4146eaea0b7bbbbfc12"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-17",
+        "path": "radar/daily/2026/11/2026-11-17.csv.gz",
+        "rows": 81,
+        "bytes": 2983,
+        "sha256": "da24d17399e5db877d1ade2eaa1127a0e3c549a574df3e604e0e4b648844259f"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-18",
+        "path": "radar/daily/2026/11/2026-11-18.csv.gz",
+        "rows": 62,
+        "bytes": 2665,
+        "sha256": "8fc708c6e286aac8751bce73510458cd4112c698d2a5154dcd2f808f46becd63"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-19",
+        "path": "radar/daily/2026/11/2026-11-19.csv.gz",
+        "rows": 101,
+        "bytes": 3775,
+        "sha256": "34c4131adf4feb1b7c503819809f3a893be199015b458243f9a85d4afb345c47"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-20",
+        "path": "radar/daily/2026/11/2026-11-20.csv.gz",
+        "rows": 54,
+        "bytes": 2318,
+        "sha256": "adc0db55cb6bec01df34255549a5b3703d5bfc8216a5ffbe1e5f11a59846e797"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-21",
+        "path": "radar/daily/2026/11/2026-11-21.csv.gz",
+        "rows": 60,
+        "bytes": 2523,
+        "sha256": "2eda57dbf5aeace61e5e299446c29f79a30a56dc3d52054fcc1e90430d691ded"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-22",
+        "path": "radar/daily/2026/11/2026-11-22.csv.gz",
+        "rows": 61,
+        "bytes": 2474,
+        "sha256": "810ac309c820bad666a4b916afec305a827bea259a181ed40c5ab5bc71afe666"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-23",
+        "path": "radar/daily/2026/11/2026-11-23.csv.gz",
+        "rows": 51,
+        "bytes": 2254,
+        "sha256": "bd277eadc06764b1d08b241f0c3b739a7d406f86d7540bae972df17356883e60"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-24",
+        "path": "radar/daily/2026/11/2026-11-24.csv.gz",
+        "rows": 61,
+        "bytes": 2471,
+        "sha256": "d85437c0b0784bf511b89c005a2e4664db3ff3d17fdd9d798c41f9deb96cd9b2"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-25",
+        "path": "radar/daily/2026/11/2026-11-25.csv.gz",
+        "rows": 52,
+        "bytes": 2290,
+        "sha256": "6dbc4693987a0c4e1404b2ccb476229ca5538ad9d288f38846d43eb39e0349ce"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-26",
+        "path": "radar/daily/2026/11/2026-11-26.csv.gz",
+        "rows": 72,
+        "bytes": 2782,
+        "sha256": "f126a805f8d937766c6c864a9c8ee6d8a2d1d7a8d0700da246b00400d022f7bd"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-27",
+        "path": "radar/daily/2026/11/2026-11-27.csv.gz",
+        "rows": 72,
+        "bytes": 2740,
+        "sha256": "362573a9f535213b6db11e86db43588652a2648d04f4776ecb7e7f03d2fb86b5"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-28",
+        "path": "radar/daily/2026/11/2026-11-28.csv.gz",
+        "rows": 59,
+        "bytes": 2389,
+        "sha256": "291fd82765f00aa1e2d22e404c36402d4e7955fb45bfa2c0eef9451a5e66b1b8"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-29",
+        "path": "radar/daily/2026/11/2026-11-29.csv.gz",
+        "rows": 56,
+        "bytes": 2246,
+        "sha256": "2c247a1d400075d8d583d2c0edb4f0abf2eadaedaaf768ded66c1c0db871397a"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-11-30",
+        "path": "radar/daily/2026/11/2026-11-30.csv.gz",
+        "rows": 41,
+        "bytes": 1873,
+        "sha256": "cc88a6c02067859844f7d3c1b631c05f276eb9e1c5577288f0fa38a0f8c2fb9b"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-12-01",
+        "path": "radar/daily/2026/12/2026-12-01.csv.gz",
+        "rows": 62,
+        "bytes": 2561,
+        "sha256": "9c01cfe8ceba7debb2580127b47a231195ecddc0e2194c50de7355e0a76122f4"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-12-02",
+        "path": "radar/daily/2026/12/2026-12-02.csv.gz",
+        "rows": 72,
+        "bytes": 2902,
+        "sha256": "3e198e2ac49cec4a21154bc66451faf7bfa579a6bd21a173db04514a035d0b6c"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-12-03",
+        "path": "radar/daily/2026/12/2026-12-03.csv.gz",
+        "rows": 62,
+        "bytes": 2476,
+        "sha256": "64530f84923bc196394939d9a7a8719f56da1725af109fc1b1677f117ca5cdfd"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-12-04",
+        "path": "radar/daily/2026/12/2026-12-04.csv.gz",
+        "rows": 57,
+        "bytes": 2510,
+        "sha256": "6f3c9587ea680da6d90fbcd3ed996ecbae00d753935b972b1d8ecd2f3204ba79"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-12-05",
+        "path": "radar/daily/2026/12/2026-12-05.csv.gz",
+        "rows": 55,
+        "bytes": 2279,
+        "sha256": "1b2e9506f6f1a032d870960984a9a33e628f09ae6970186efae96fcefdac3c55"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-12-06",
+        "path": "radar/daily/2026/12/2026-12-06.csv.gz",
+        "rows": 51,
+        "bytes": 2310,
+        "sha256": "63a77179e0bc3cae97ac900315cf19c4b3347c86e7dd2dac87df6fe059893293"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-12-07",
+        "path": "radar/daily/2026/12/2026-12-07.csv.gz",
+        "rows": 56,
+        "bytes": 2399,
+        "sha256": "14333344755917b43a75d8a3288e4850cc7ed0cb372b74ee74016cfbdba34137"
+      },
+      {
+        "dataset": "radar",
+        "day": "2026-12-08",
+        "path": "radar/daily/2026/12/2026-12-08.csv.gz",
+        "rows": 92,
+        "bytes": 3212,
+        "sha256": "425d31b01ee23d3c83b51672ce65d0515964724933578840eca73cb9ce5dbe0d"
+      },
+      {
+        "dataset": "registry_changes",
+        "day": "2026-12-09",
+        "path": "registry_changes/daily/2026/12/2026-12-09.csv.gz",
+        "rows": 3298,
+        "bytes": 73001,
+        "sha256": "3184eb764ff28a243a4b5d24f5a1e518679a028890037c8cfcde267aa8f09d3e"
+      },
+      {
+        "dataset": "stdio_sandbox",
+        "day": "2026-12-09",
+        "path": "stdio_sandbox/daily/2026/12/2026-12-09.csv.gz",
+        "rows": 851,
+        "bytes": 23270,
+        "sha256": "e865ea5c78674ac00bec645cf84e033792de71cd9a3aff02842ab9b57222f612"
+      }
+    ]
+  },
+  "private_archive": {
+    "note": "Not published. Digests only; files can be shown later and checked against these values.",
+    "manifest_sha256": "d0ce645bdfcca99ff46ee3ab5e3b43763e1e696e1dd47bccdbcf43f4b4133af2",
+    "entries": 468,
+    "new_entries": [
+      {
+        "dataset": "interactions",
+        "day": "2026-12-09",
+        "rows": 78,
+        "bytes": 3425,
+        "sha256": "b5b16b9ce184c3313afc90d0d60eb0e80d123fe44ea202bd3c13e8bc0ecb8835"
+      },
+      {
+        "dataset": "lookups",
+        "day": "2026-12-09",
+        "rows": 73517,
+        "bytes": 3811231,
+        "sha256": "b2b1e2950e6d41b36fa55dc38397209c4d7d17c647f71318258615341f9ba573"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-10-26",
+        "rows": 0,
+        "bytes": 20,
+        "sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-10-27",
+        "rows": 0,
+        "bytes": 20,
+        "sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-10-28",
+        "rows": 198,
+        "bytes": 8321,
+        "sha256": "f32fbe15f562aef2580932572c0652ce7c5426e2ae44f08965e3d6f41be474b4"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-10-29",
+        "rows": 32,
+        "bytes": 1721,
+        "sha256": "d4055e395312d0a221b40f18092ef5b268b00b64a1be784b901cbf02860f30fc"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-10-30",
+        "rows": 48,
+        "bytes": 2301,
+        "sha256": "28f2cb48291e58120cd801834a7ae8f968c524c2e36350e94129e652bacb8f42"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-10-31",
+        "rows": 39,
+        "bytes": 1978,
+        "sha256": "5a93c7d0e6948a83a91556bf1b8de2eb33b6d3f5c924c480d98c7df0fc7bfead"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-01",
+        "rows": 43,
+        "bytes": 2240,
+        "sha256": "ea4401b911186c21b98ecadf6bd2e593c2aa1b511b386756b3263219faa0fc32"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-02",
+        "rows": 28,
+        "bytes": 1627,
+        "sha256": "a3966810dba44ed272985e7949292f80320d4a72853be46589b45c6f0d94f2c0"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-03",
+        "rows": 32,
+        "bytes": 1888,
+        "sha256": "d12c3fd9f4127c7d10822c34a848533b5f3556707adb392dd41ed2a5f26861c1"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-04",
+        "rows": 9,
+        "bytes": 595,
+        "sha256": "5ce974225b5199c5cba3f314d1b36b993275c280617b5cf94314b24e0138cda9"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-05",
+        "rows": 59,
+        "bytes": 2785,
+        "sha256": "af1c5f7a2ccfad31d4bee131e25b4dbb98164ac1c7e6103c750832dd07406c99"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-06",
+        "rows": 32,
+        "bytes": 1902,
+        "sha256": "bc74656dbc822b23146141115849228bf5042928483f48a908ce463ac380de1d"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-07",
+        "rows": 2,
+        "bytes": 357,
+        "sha256": "f79c9050131f18fc5926280221075cf154b4078c9c68181106f95c59d73d103d"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-08",
+        "rows": 145,
+        "bytes": 5804,
+        "sha256": "7c72118bbed53cd04db19e7b719240ad67baa40a06b5de46653fd5d27ce39fb0"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-09",
+        "rows": 51,
+        "bytes": 2398,
+        "sha256": "049da65febb6b60bacd5b150d84bdc44d2a29f71721d66c6bbf4ef255865abe0"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-10",
+        "rows": 44,
+        "bytes": 2217,
+        "sha256": "6891674911405fab219944e0d71ed54d82d03009d36d22a37ba585cf629a6f36"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-11",
+        "rows": 80,
+        "bytes": 3471,
+        "sha256": "73d3182e27893f6c531dcf122f8d2386ab1cc692c8b8530d9b9fb7a4bfe76e39"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-12",
+        "rows": 86,
+        "bytes": 3623,
+        "sha256": "e4d78724a3882fcfbd5a56fb028ed31cdf01e2ec1d46fccb2c13819f57a591c5"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-13",
+        "rows": 99,
+        "bytes": 4033,
+        "sha256": "238e33bfec100ae730f0eaa193bddeef71252861b571131013d6db0edf494985"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-14",
+        "rows": 222,
+        "bytes": 6757,
+        "sha256": "a296242072561aac2dff47b450afc8727f8ab63aef499c6805642d121d7ba11e"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-15",
+        "rows": 69,
+        "bytes": 3112,
+        "sha256": "097e152b0b4ee02887339e661c787cefa9bbd61f93810909dfc01b6bbb878e0f"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-16",
+        "rows": 48,
+        "bytes": 2295,
+        "sha256": "e46b20ba79c62c24c27d601c4ca992bced8bd6bfacdb983eac97da180dd4e07f"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-17",
+        "rows": 55,
+        "bytes": 2460,
+        "sha256": "c13fc8cbe99cad16b0796066100ec3db149902e550f043b82c580c40ce27ccfa"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-18",
+        "rows": 78,
+        "bytes": 3397,
+        "sha256": "26c4400d7ba5ba31b3001d35fa24e09a1986501627eda99523000bc963b728b6"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-19",
+        "rows": 67,
+        "bytes": 3089,
+        "sha256": "6fc37f1f53e0023a1e81397999579974e0b0973a27431e96645898d7f6f24cae"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-20",
+        "rows": 99,
+        "bytes": 4041,
+        "sha256": "ec5bc33e27be92a612071b3770307dacbb4009b4a3b0c279ff53f9fd74401783"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-21",
+        "rows": 54,
+        "bytes": 2610,
+        "sha256": "098a030b3cefd8c5f8b8d709e425468a865789bc98b17c9a57b3c145ab44ee75"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-22",
+        "rows": 59,
+        "bytes": 2758,
+        "sha256": "2ffe98802ff485c815a34a06419d091b9ec092e823d84cb24179ec5d442fd594"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-23",
+        "rows": 59,
+        "bytes": 2656,
+        "sha256": "4594253eaf1b5266d90b31a16bcc00901b1b165f0a4a5a55ec13203eab649552"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-24",
+        "rows": 53,
+        "bytes": 2663,
+        "sha256": "85aa068388fe50a71017c7b52a5f311f8288a6694d667c5e98f8dd0d30facabb"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-25",
+        "rows": 61,
+        "bytes": 2766,
+        "sha256": "25df62459414e8cc4e7837018598f33f51f101a6b94fe60257ff695902d5d347"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-26",
+        "rows": 55,
+        "bytes": 2648,
+        "sha256": "4845ad6f7b17edf524c1912624baea27d30b07cdf1372816af354a48b995a156"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-27",
+        "rows": 73,
+        "bytes": 3176,
+        "sha256": "e8db1cf6820bef22ca7441f61da8a3e6383f098dc5c3b9494cc6d1dfef35c1c1"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-28",
+        "rows": 66,
+        "bytes": 2842,
+        "sha256": "c05a704b1083067e73d99d7744a0e139683ca28b59d2707de74867399492de04"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-29",
+        "rows": 61,
+        "bytes": 2710,
+        "sha256": "e9c66a73b4528b37fcec3daf0f72da26b8432945bf273f2d494237402cd457b9"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-11-30",
+        "rows": 57,
+        "bytes": 2665,
+        "sha256": "cffb5ffa78aab95e170e0d9c8e9c5a7a5c738f0c2a0a4f4297e2cd35398af09f"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-12-01",
+        "rows": 44,
+        "bytes": 2308,
+        "sha256": "7058c91fb9b89742740676bd7630fcf3dcadbaad8ee1f98430f8564bad98a2ba"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-12-02",
+        "rows": 59,
+        "bytes": 2695,
+        "sha256": "c5258a8a8adb148d7400f234e5306b469560548b7ef4fd2d43ab4c47e5911332"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-12-03",
+        "rows": 71,
+        "bytes": 3181,
+        "sha256": "27086c8e9af34306a4abd40ad2dc046c0ec8abb1386afafa3d6885fe25481c09"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-12-04",
+        "rows": 65,
+        "bytes": 2946,
+        "sha256": "b44dc61c02cfe8a5debba31666b7814e4025f2efa66fe467eb17d3b5b06cb825"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-12-05",
+        "rows": 54,
+        "bytes": 2564,
+        "sha256": "83b7ef80e2cfb57ee7c19380f39d7a1780f32bb73c35363f5a160b45e2a18f40"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-12-06",
+        "rows": 57,
+        "bytes": 2789,
+        "sha256": "a81db2095bbbb1a826124fb5825345cf3d56b832ec2bcfaca4ad5569192c942d"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-12-07",
+        "rows": 52,
+        "bytes": 2556,
+        "sha256": "8b74c09662cc5c3f85d2f0c3b605b9305fd4cedaf97ea1ee15228eb618bce5db"
+      },
+      {
+        "dataset": "notable",
+        "day": "2026-12-08",
+        "rows": 56,
+        "bytes": 2692,
+        "sha256": "51e72d414ac2e5eca0872a33e76a6efadce0009262b35475080482cc45b05b8a"
+      },
+      {
+        "dataset": "reviews",
+        "day": "2026-12-09",
+        "rows": 0,
+        "bytes": 20,
+        "sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+      },
+      {
+        "dataset": "sandbox_runs",
+        "day": "2026-12-08",
+        "rows": 927,
+        "bytes": 144562,
+        "sha256": "3e3603d9e3a6fcf936d5e78e03845d641468ce3a788a682dfa56dee51e85031c"
+      },
+      {
+        "dataset": "tool_defs",
+        "day": "2026-12-09",
+        "rows": 16406,
+        "bytes": 12728799,
+        "sha256": "082f532be5df4d45e0414cbca906ebf57c65a78784eb58750a1e529c06b6331a"
+      },
+      {
+        "dataset": "tool_flags",
+        "day": "2026-12-09",
+        "rows": 649,
+        "bytes": 30428,
+        "sha256": "5f0c2a28dd0fe1fa236ca92879528402fd55c2a696fbc8d8bce585f811a713b9"
+      },
+      {
+        "dataset": "tool_set_versions",
+        "day": "2026-12-09",
+        "rows": 2790,
+        "bytes": 2340070,
+        "sha256": "5dd50e5a33d6f4393dc8713be0be7829287f49a0c745441802e0c474dccb528e"
+      }
+    ]
+  }
+}
