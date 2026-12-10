@@ -1,8 +1,8 @@
 # Lowdown Scanner Report: MCP Registry reachability observations
 
-- **Data as of:** 2026-12-09 00:58 UTC (2026-12-09 09:58 KST), the end of the most recent Scanner run
-- **Report generated:** 2026-12-09 01:13 UTC
-- **Observation period:** 2026-10-06 to 2026-12-09 (UTC)
+- **Data as of:** 2026-12-10 01:53 UTC (2026-12-10 10:53 KST), the end of the most recent Scanner run
+- **Report generated:** 2026-12-10 02:10 UTC
+- **Observation period:** 2026-10-06 to 2026-12-10 (UTC)
 
 Lowdown Scanner observes 10,000 MCP Registry entries every day and records MCP initialize and tools/list reachability, HTTP status, latency, and tool-count changes. This report summarizes the most recent run. The 10,000 entries are a fixed sample (cohort `2026-10-29-v3`): all 2,000 entries of the earlier cohort `2026-10-07-v1` plus 8,000 entries added when the sample was extended, selected from the official MCP Registry with a per-host limit (rules in the README) and unchanged since. They are Registry entries, not operators, and they do not represent the whole Registry.
 
@@ -20,62 +20,63 @@ Lowdown Scanner observes 10,000 MCP Registry entries every day and records MCP i
 | Measure | Count |
 |---|---|
 | Cohort entries (fixed sample, `2026-10-29-v3`) | 10,000 |
-| Cohort entries with at least one observation row in this run | 9,832 |
-| Cohort entries with no observation row in this run | 168 |
-| Entries of the earlier cohort `2026-10-07-v1` with at least one observation row (of 2,000) | 1,945 |
-| Observation rows in this run (an entry with several remotes has several rows) | 9,987 |
+| Cohort entries with at least one observation row in this run | 9,830 |
+| Cohort entries with no observation row in this run | 170 |
+| Entries of the earlier cohort `2026-10-07-v1` with at least one observation row (of 2,000) | 1,944 |
+| Observation rows in this run (an entry with several remotes has several rows) | 9,985 |
 | Rows where the Scanner did not call the URL (blocked by its safety checks) | 2 |
-| Probe attempts (observation rows minus rows not called) | 9,985 |
+| Probe attempts (observation rows minus rows not called) | 9,983 |
 
 ## Reach level of probe attempts
 
-| reached_level | Meaning | Count (of 9,985 probe attempts) |
+| reached_level | Meaning | Count (of 9,983 probe attempts) |
 |---|---|---|
-| 2 | initialize and tools/list completed | 5,488 |
-| 1 | initialize completed; tools/list did not | 44 |
-| 0 | initialize did not complete | 4,453 |
+| 2 | initialize and tools/list completed | 5,460 |
+| 1 | initialize completed; tools/list did not | 47 |
+| 0 | initialize did not complete | 4,476 |
 
 ## HTTP status of probe attempts
 
-| HTTP status | Count (of 9,985) |
+| HTTP status | Count (of 9,983) |
 |---|---|
-| 200 | 5,516 |
-| 401 | 3,078 |
-| no HTTP response | 444 |
-| 404 | 324 |
+| 200 | 5,491 |
+| 401 | 3,070 |
+| no HTTP response | 451 |
+| 404 | 328 |
 | 302 | 168 |
-| 503 | 87 |
-| 502 | 55 |
-| 402 | 51 |
+| 503 | 86 |
+| 502 | 59 |
+| 402 | 49 |
 | 301 | 34 |
+| 403 | 30 |
 | 530 | 28 |
 | 400 | 27 |
-| 403 | 27 |
+| 500 | 27 |
 | 405 | 26 |
 | 308 | 24 |
 | 410 | 24 |
-| 429 | 20 |
+| 429 | 23 |
 | 307 | 19 |
-| 500 | 16 |
+| 525 | 5 |
 | 421 | 4 |
-| 525 | 4 |
-| 526 | 4 |
+| 526 | 3 |
+| 202 | 2 |
 | 522 | 2 |
 | 201 | 1 |
 | 451 | 1 |
-| 501 | 1 |
+| 523 | 1 |
 
 ## Error types of probe attempts
 
-| error_type | Count (of 9,985) |
+| error_type | Count (of 9,983) |
 |---|---|
-| none | 9,525 |
-| dns | 243 |
-| timeout | 106 |
-| tls | 69 |
-| invalid_response | 16 |
+| none | 9,511 |
+| dns | 254 |
+| timeout | 99 |
+| tls | 70 |
+| invalid_response | 19 |
 | conn_reset | 15 |
-| conn_refused | 10 |
+| conn_refused | 14 |
 | network_error | 1 |
 
 ## Hosts of probe attempts
@@ -84,8 +85,8 @@ A host is the hostname of a remote URL. Several entries can share one host, and 
 
 | Measure | Value |
 |---|---|
-| Distinct hosts among probe attempts | 9,121 |
-| Distinct hosts with at least one reached_level 2 row | 4,874 |
+| Distinct hosts among probe attempts | 9,119 |
+| Distinct hosts with at least one reached_level 2 row | 4,848 |
 | Share of probe attempts on the most frequent host | 2.1% |
 | Share of probe attempts on the three most frequent hosts | 4.3% |
 
@@ -95,13 +96,13 @@ Totals change when the cohort changes. To compare across the change, use the `20
 
 | Run date (UTC) | Cohort | Observation rows | Entries with a row | Rows with reached_level 2 | `2026-10-07-v1` entries with a row | `2026-10-07-v1` rows with reached_level 2 |
 |---|---|---|---|---|---|---|
-| 2026-12-03 | `2026-10-29-v3` | 10,003 | 9,845 | 5,468 | 1,949 | 1,206 |
 | 2026-12-04 | `2026-10-29-v3` | 10,002 | 9,845 | 5,486 | 1,949 | 1,207 |
 | 2026-12-05 | `2026-10-29-v3` | 10,002 | 9,845 | 5,471 | 1,949 | 1,209 |
 | 2026-12-06 | `2026-10-29-v3` | 10,000 | 9,843 | 5,468 | 1,948 | 1,202 |
 | 2026-12-07 | `2026-10-29-v3` | 10,000 | 9,843 | 5,480 | 1,948 | 1,206 |
 | 2026-12-08 | `2026-10-29-v3` | 9,993 | 9,836 | 5,469 | 1,946 | 1,204 |
 | 2026-12-09 | `2026-10-29-v3` | 9,987 | 9,832 | 5,488 | 1,945 | 1,203 |
+| 2026-12-10 | `2026-10-29-v3` | 9,985 | 9,830 | 5,460 | 1,944 | 1,201 |
 
 ## Data
 
