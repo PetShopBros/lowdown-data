@@ -13,6 +13,17 @@
   },
   "items": [
     {
+      "id": "https://petshopbros.github.io/lowdown-data/days/2026-12-13.html",
+      "url": "https://petshopbros.github.io/lowdown-data/days/2026-12-13.html",
+      "title": "MCP daily record 2026-12-13",
+      "content_text": "Registry: 3,368 new names, 59 removals, 2,942 version changes, 34 status changes, 335 remote changes, 707 description changes. Observed sample: 9,822 of 10,000 servers; tools/list reached on 5,446 of 9,979 attempts. Tool definitions vs previous run: 269 description changes and 146 schema changes among 5,420 compared servers. Declared packages (snapshot 2026-12-12): npm 2 status facts, 415 new latest versions; PyPI 0 status facts, 162 new latest versions.",
+      "date_published": "2026-12-13T02:08:22.339+00:00",
+      "_lowdown": {
+        "day": "2026-12-13",
+        "data": "https://petshopbros.github.io/lowdown-data/days/2026-12-13.json"
+      }
+    },
+    {
       "id": "https://petshopbros.github.io/lowdown-data/days/2026-12-10.html",
       "url": "https://petshopbros.github.io/lowdown-data/days/2026-12-10.html",
       "title": "MCP daily record 2026-12-10",
@@ -329,17 +340,6 @@
       "_lowdown": {
         "day": "2026-11-12",
         "data": "https://petshopbros.github.io/lowdown-data/days/2026-11-12.json"
-      }
-    },
-    {
-      "id": "https://petshopbros.github.io/lowdown-data/days/2026-11-11.html",
-      "url": "https://petshopbros.github.io/lowdown-data/days/2026-11-11.html",
-      "title": "MCP daily record 2026-11-11",
-      "content_text": "Registry: 841 new names, 17 removals, 2,474 version changes, 6 status changes, 35 remote changes, 587 description changes. Observed sample: 9,912 of 10,000 servers; tools/list reached on 5,582 of 10,043 attempts. Tool definitions vs previous run: 348 description changes and 212 schema changes among 5,551 compared servers. First observed by Lowdown: 3 values. Declared packages (snapshot 2026-11-10): npm 3 status facts, 409 new latest versions; PyPI 0 status facts, 177 new latest versions.",
-      "date_published": "2026-11-11T01:58:42.088+00:00",
-      "_lowdown": {
-        "day": "2026-11-11",
-        "data": "https://petshopbros.github.io/lowdown-data/days/2026-11-11.json"
       }
     }
   ]
