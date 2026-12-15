@@ -1,0 +1,91 @@
+{
+  "schema": "lowdown-market-day/2",
+  "day": "2026-12-11",
+  "data_as_of": "2026-12-11T02:14:08.753+00:00",
+  "scan_run_id": "3c3f5736-170c-4db8-8be1-83d1b94cc7bb",
+  "source": {
+    "name": "Lowdown",
+    "page": "https://petshopbros.github.io/lowdown-data/days/2026-12-11.html",
+    "dataset": "https://github.com/PetShopBros/lowdown-data",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "cite": "Lowdown, MCP daily record 2026-12-11 (data as of 2026-12-11T02:14:08.753+00:00), https://petshopbros.github.io/lowdown-data/days/2026-12-11.html, CC BY 4.0"
+  },
+  "registry": {
+    "counts": {
+      "new": 0,
+      "removed": 0,
+      "restored": 0,
+      "version": 0,
+      "status": 0,
+      "remotes": 0,
+      "packages": 0,
+      "description": 0
+    },
+    "unlisted": 0,
+    "items": {
+      "new": [],
+      "removed": [],
+      "restored": [],
+      "version": [],
+      "status": [],
+      "remotes": [],
+      "packages": [],
+      "description": []
+    }
+  },
+  "observations": {
+    "current": {
+      "cohort_version": "2026-10-29-v3",
+      "cohort_size": 10000,
+      "targets_observed": 9827,
+      "probe_attempts": 9985,
+      "reached_level": {
+        "0": 4544,
+        "1": 44,
+        "2": 5397
+      }
+    },
+    "previous": {
+      "cohort_version": "2026-10-29-v3",
+      "cohort_size": 10000,
+      "targets_observed": 9830,
+      "probe_attempts": 9983,
+      "reached_level": {
+        "0": 4476,
+        "1": 47,
+        "2": 5460
+      }
+    }
+  },
+  "tool_definitions": {
+    "compared": 5379,
+    "description_changed": 298,
+    "schema_changed": 172,
+    "namespaces_with_changes": 189,
+    "previous_data_as_of": "2026-12-10T01:53:13.863+00:00"
+  },
+  "first_observed": [],
+  "packages": {
+    "snapshot_day": "2026-12-10",
+    "npm": {
+      "compared": true,
+      "latest_changed": 377,
+      "events": [
+        {
+          "package": "@mastyf_ai/server",
+          "kind": "deprecated",
+          "declared_by": [
+            "io.github.mastyf-ai/mastyf.ai"
+          ],
+          "old": "4.1.13"
+        }
+      ]
+    },
+    "pypi": {
+      "compared": true,
+      "latest_changed": 191,
+      "events": []
+    }
+  }
+}
