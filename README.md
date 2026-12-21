@@ -86,7 +86,7 @@ Common `metadata` keys: `remote_url`, `remote_index`, `registry_version`, `scann
 | `scan_run_id` | Id of that Scanner run |
 | `name` | Registry server name |
 | `kind` | `new`, `removed`, `restored`, `version`, `status`, `remotes`, `packages`, or `description` |
-| `old_value`, `new_value` | Value before and after (for `description`, a hash; descriptions are not stored) |
+| `old_value`, `new_value` | Value before and after (for `description`, a hash; since 2026-12-20 Lowdown keeps the description text privately, and it is not published) |
 | `hosts` | Remote hosts declared by the entry (for `remotes`, hosts before and after combined) |
 
 Registry state snapshots have the columns `name`, `version`, `status`, `remotes_key`, `packages_key`, `desc_hash`, `hosts`, `first_seen_at`, `baseline`, `removed_at`, `updated_at`. Entries present on 2026-10-19, when recording began, are marked `baseline` and their `first_seen_at` is the time of that first run, not the time they first appeared in the Registry.
